@@ -1,0 +1,562 @@
+
+
+
+
+
+
+
+
+* {
+    margin: 0px;
+    padding: 0px;
+    /* box-sizing: border-box; */
+}
+
+a, a:hover {
+  text-decoration: none;
+  /* color: #000; */
+}
+
+body {
+  font-size: 14px;
+  line-height: 24px;
+}
+
+h1,h2,h3,h4,h5,h6 {
+  font-family: 'Leto', 'Times New Roman', Times, serif;
+}
+
+li {
+  list-style-type: none;
+  display: inline-block;
+}
+/* Global CSS Start Here */
+.container {
+  width: 1160px;
+  margin: 0 auto;
+  /* height: auto; */
+}
+
+.row {
+  width: 100%;
+  float: left;
+}
+
+.col-md-6 {
+  width: 50%;
+  float: left;
+}
+.col-md-12 { 
+  width: 100%;
+  float: left;
+}
+.col-md-4 {
+  width: 33.33%;
+  float: left;
+}
+
+/* Global CSS End Here */
+
+
+/* header-section CSS Start Here */
+.header-section {
+  width: 100%;
+  float: left;
+  background: #f6f9f9;
+}
+.header-section .logo {
+  padding: 15px 0;
+}
+.header-section .nav {
+  padding: 24px 0;
+  text-align: right;
+}
+.header-section .nav ul li {
+  margin-left: 25px;
+  font-size: 16px;
+  font-weight: 900;
+  line-height: 24px;
+  text-transform: uppercase;
+}
+.header-section .nav ul li a {
+  color: #000;
+  transition: 1s;
+
+}
+.header-section .nav ul li a:hover {
+  color: #15a4fa;
+  font-size: 20px;
+  /* background: #15a4fa; */
+}
+
+/* header-section CSS End Here */
+
+
+/* banner-section CSS Start Here */
+
+.banner-section {
+  width: 100%;
+  float: left;
+  padding: 80px 0;
+  background: url(../img/Banner.png);
+}
+
+.banner-section .banner-inner {
+  padding: 80px 0;
+  text-align: center;
+}
+.banner-section .banner-inner h1 {
+  font-size: 80px;
+  font-weight: 900;
+  color: #fff;
+  line-height: 100px;
+  text-transform: uppercase;
+  /* margin-bottom: 20px; */
+  margin-top: 80px;
+}
+
+.divider {
+  width: 40%;
+  height: 2px;
+  margin: 25px auto;
+  background: #15a4fa;
+  border: none;
+}
+
+.banner-section .banner-inner p {
+  font-size: 16px;
+  font-weight: 500;
+  color: #fff;
+  line-height: 24px;
+  /* text-transform: uppercase; */
+  margin-bottom: 60px;
+}
+.banner-section .banner-inner .btn-info {
+  border: 1px solid #15a4fa;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 600;
+  padding: 10px 25px;
+  color: #fff;
+  background: transparent;
+  border-radius: 2px;
+  transition: 1s;
+  display: inline-block;
+  text-transform: capitalize;
+}
+
+.banner-section .banner-inner .btn-info:hover {
+  background: #15a4fa;
+  color: #fff;
+  font-size: 18px;
+  border: 1px solid #15a4fa;
+  border-radius: 5px;
+}
+.banner-section .banner-inner .icon {
+  padding: 80px 0 10px;
+  margin-top: 80px;
+}
+/* banner-section CSS End Here */
+
+
+/* Simple Section CSS Start Here */
+
+.simple-section {
+  width: 100%;
+  float: left;
+  padding: 80px 0;
+  background: #f6f9f9;
+}
+
+.simple-section .simple-inner {
+  text-align: center;
+}
+
+.simple-section .simple-inner h1 {
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 50px;
+  color: #000;
+  margin-bottom: 20px;
+}
+
+.simple-section .simple-inner p {
+  font-size: 20px;
+  line-height: 24px;
+  color: #999;
+  font-weight: 400;
+}
+
+/* Simple Section CSS End Here */
+
+
+
+
+
+/* Feature Section CSS Start Here */
+.feature-section {
+  width: 100%;
+  float: left;
+  padding: 80px 0;
+}
+.feature-section .feature-inner {
+  text-align: center;
+}
+
+.feature-section .feature-inner img {
+  margin-bottom: 20px;
+}
+.feature-section .feature-inner h3 {
+  font-size: 22px;
+  color: #000;
+  margin-bottom: 15px;
+}
+
+.feature-section .feature-inner p {
+  font-size: 14px;
+  color: #999;
+}
+
+/* Feature Section CSS End Here */
+
+
+/* Showcase Section CSS Start Here */
+
+.showcase-section {
+  width: 100%;
+  float: left;
+  padding: 80px 0;
+  background: #f6f9f9;
+}
+
+.showcase-section .showcase-title {
+  width: 100%;
+  float: left;
+  text-align: center;
+  padding-bottom: 60px;
+}
+
+.showcase-section .showcase-title h1 {
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 50px;
+  color: #000;
+  margin-bottom: 20px;
+}
+
+.showcase-section .showcase-title p {
+  font-size: 20px;
+  line-height: 24px;
+  color: #999;
+  font-weight: 400;
+} 
+
+.showcase-section .gap {
+  margin-top: 20px;
+}
+
+.showcase-section .showcase-inner {
+  position: relative;
+}
+.showcase-inner .port-hover {
+  width: 93.5%;
+  height: 97.5%;
+  top: 0;
+  left: 0;
+  position: absolute;
+  background: rgb(25, 156, 235, 0.8);
+  display: none;
+}
+
+.inner-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.showcase-inner:hover .port-hover {
+  display: block;
+}
+
+.port-hover a {
+  margin: 0 5px;
+}
+
+
+/* Showcase Section CSS End Here */
+
+
+
+
+/* Stay Section CSS Start Here */
+.stay-section{
+  width: 100%;
+  float: left;
+  padding: 80px 0;
+  background: url(../img/Stay.png) center top no-repeat;
+  background-size: cover;
+}
+
+.stay-section .title {
+  text-align: center;
+  padding-bottom: 50px;
+}
+
+.stay-section .title h1 {
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 52px;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.stay-section .title p {
+  font-size: 14px;
+  line-height: 24px;
+  font-weight: 400;
+  color: #999;
+}
+
+.main-form {
+  width: 55%;
+  margin: 0 auto;
+}
+
+.form-group {
+  margin: 10px 0;
+}
+
+.form-control {
+  width: 95%;
+  padding: 12px;
+  background: transparent;
+  border: 2px solid #999;
+  border-radius: 5px;
+  font-size: 14px;
+  color: #fff;
+}
+
+.col-md-8 {
+  width: 66.66%;
+  float: left;
+}
+
+span {
+  color: #fff;
+  font-size: 16px;
+  margin-left: 10px;
+}
+
+.btn-primary {
+  background: transparent;
+  padding: 10px 30px;
+  font-size: 16px;
+  color: #fff;
+  border: 1px solid #15a4fa;
+  border-radius: 2px;
+  transition: 1s;
+}
+
+.btn-primary:hover {
+  background: #15a4fa;
+  color: #fff;
+}
+
+.text-right {
+  text-align: right;
+}
+
+
+
+/* Stay Section CSS End Here */
+
+
+
+
+/* Forms Section CSS Start Here */
+
+.form-section {
+  width: 100%;
+  float: left;
+  padding: 80px 0;
+  background: url(../img/Stay.png);
+
+}
+
+.form-section .form-title {
+  width: 100%;
+  float: left;
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.form-section .form-title h1 {
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 50px;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.form-section .form-title p {
+  font-size: 16px;
+  line-height: 24px;
+  color: #999;
+  font-weight: 400;
+} 
+
+.info {
+  text-align: center;
+}
+
+input{
+  background: transparent;
+  outline: none;
+  border: 1px solid #999;
+  color: #fff;
+  margin-top: 20px;
+  border-radius: 5px;
+  padding-left: 20px;
+
+}
+
+textarea{
+  background: transparent;
+  width: 350px;
+  height: 150px;
+  outline: none;
+  border: 1px solid #999;
+  color: #999;
+  margin-top: 20px;
+  border-radius: 5px;
+  padding-left: 20px;
+  padding-top: 20px;
+  font-size: 16px;
+}
+
+.box {
+  
+  justify-content: space-between;
+  align-items: center;
+}
+
+.box input {
+  height: 15px;
+  width: 15px;
+
+}
+label {
+  color: #fff;
+  margin-left: 5px;
+
+
+}
+
+.btn {
+  background: transparent;
+  padding: 10px 30px;
+  border: 1px solid #15a4fa;
+  border-radius: 5px;
+  margin-left: 140px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.foot-title{
+  margin-top: 10px;
+
+}
+
+.foot-icon {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-right: 0;
+  margin-top: 10px;
+}
+
+.foot-icon a img {
+  width: 20px;
+  height: 20px;
+  align-items: right;
+}
+
+
+/* Forms Section CSS End Here */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
+.row:after {
+  content: "";
+  clear: both;
+  display: Block;
+}
+
+.col-1 {width: 8.33%;}
+.col-2 {width: 16.66%;}
+.col-3 {width: 25%;}
+.col-4 {width: 33.33%;}
+.col-5 {width: 41.66%;}
+.col-6 {width: 50%;}
+.col-7 {width: 58.33%;}
+.col-8 {width: 66.66%;}
+.col-9 {width: 75%;}
+.col-10 {width: 83.33%;}
+.col-11 {width: 91.66%;}
+.col-12 {width: 100%;}
+
+
+[class*="col-"] {
+  float: left;
+  border: 1px solid gray;
+}
+
+
+.col-md-1 {width: 8.33%;}
+.col-md-2 {width: 16.66%;}
+.col-md-3 {width: 25%;}
+.col-md-4 {width: 33.33%;}
+.col-md-5 {width: 41.66%;}
+.col-md-6 {width: 50%;}
+.col-md-7 {width: 58.33%;}
+.col-md-8 {width: 66.66%;}
+.col-md-9 {width: 75%;}
+.col-md-10 {width: 83.33%;}
+.col-md-11 {width: 91.66%;}
+.col-md-12 {width: 100%;}
+
+[class*="col-md-"] {
+  float: left;
+  border: 1px solid gray;
+}
+
+
+.row {
+  position: relative;
+}
+.row:after {
+  content: "";
+  clear: both;
+  display: Block;
+}
+
+.container {
+  width: 85%;
+  height: auto;
+  margin: 0 auto;
+}
+ */
